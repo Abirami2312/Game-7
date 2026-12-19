@@ -862,6 +862,11 @@ document.addEventListener('visibilitychange', () => {
 canvas.addEventListener('mousedown', (e) => {
   sfx.init();
 
+  if (gameState === STATE.PAUSED) {
+    gameState = stateBeforePause;
+    return;
+  }
+
   if (gameState !== STATE.PLAYING) {
     if (gameState === STATE.MENU) initLevel(1);
     else if (gameState === STATE.LEVEL_CLEAR) initLevel(2);
