@@ -845,6 +845,16 @@ window.addEventListener('keydown', (e) => {
     return;
   }
 
+  if (e.code === 'Escape') {
+    if (gameState === STATE.PLAYING) {
+      stateBeforePause = gameState;
+      gameState = STATE.PAUSED;
+    } else if (gameState === STATE.PAUSED) {
+      gameState = stateBeforePause;
+    }
+    return;
+  }
+
   if (gameState === STATE.PAUSED && (e.code === 'Space' || e.code === 'Enter')) {
     gameState = stateBeforePause;
     return;
