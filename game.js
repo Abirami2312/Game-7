@@ -86,6 +86,7 @@ let currentLevel = 1;
 let loseReason = '';
 let globalTime = 0;
 let shakeTimer = 0;
+let stateBeforePause = STATE.PLAYING;
 
 const keys = {};
 
