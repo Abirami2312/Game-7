@@ -752,6 +752,16 @@ function render() {
       '[ CLICK OR PRESS SPACE TO ENTER VAULT 01 ]',
       '#5ef2c8'
     );
+  } else if (gameState === STATE.PAUSED) {
+    drawModal(
+      'VAULT OPERATION PAUSED',
+      [
+        'Cryo vault systems are on standby.',
+        'Ambient light and frost fractures are frozen while this tab is inactive.'
+      ],
+      '[ PRESS SPACE OR ENTER TO RESUME ]',
+      '#7ef9ff'
+    );
   } else if (gameState === STATE.LEVEL_CLEAR) {
     drawModal(
       'VAULT 01 SILHOUETTES CAPTURED',
@@ -809,6 +819,11 @@ window.addEventListener('keydown', (e) => {
   if (e.code === 'KeyR') {
     initLevel(currentLevel);
     gameState = STATE.PLAYING;
+    return;
+  }
+
+  if (gameState === STATE.PAUSED && (e.code === 'Space' || e.code === 'Enter')) {
+    gameState = stateBeforePause;
     return;
   }
 
