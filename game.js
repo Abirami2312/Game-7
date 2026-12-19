@@ -75,6 +75,7 @@ const sfx = new CryoAudio();
 const STATE = {
   MENU: 'MENU',
   PLAYING: 'PLAYING',
+  PAUSED: 'PAUSED',
   LEVEL_CLEAR: 'LEVEL_CLEAR',
   GAME_OVER: 'GAME_OVER',
   VICTORY: 'VICTORY'
