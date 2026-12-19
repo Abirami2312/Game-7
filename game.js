@@ -711,6 +711,9 @@ function drawHUD() {
     const captured = level.targets.filter((t) => t.captured).length;
     ctx.fillStyle = '#5ef2c8';
     ctx.fillText(`SILHOUETTES: ${captured}/${level.targets.length}`, 905, 47);
+
+    ctx.fillStyle = '#9fd3eb';
+    ctx.fillText(`BEST: ${bestScore}`, 1120, 47);
   }
 }
 
