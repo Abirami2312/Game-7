@@ -87,6 +87,7 @@ let loseReason = '';
 let globalTime = 0;
 let shakeTimer = 0;
 let stateBeforePause = STATE.PLAYING;
+let bestScore = 0;
 
 const keys = {};
 
