@@ -289,6 +289,15 @@ function tryCaptureTarget(targetIdx = null) {
     if (currentLevel < 2) {
       gameState = STATE.LEVEL_CLEAR;
     } else {
+      const score = Math.round(level.lightLeft * 10 + level.movesLeft * 25 + drone.integrity);
+      if (score > bestScore) {
+        bestScore = score;
+        try {
+          localStorage.setItem('cryo-aperture-best', String(bestScore));
+        } catch (error) {
+          // Storage can be unavailable in privacy-restricted browsers.
+        }
+      }
       gameState = STATE.VICTORY;
     }
   }
