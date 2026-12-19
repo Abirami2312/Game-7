@@ -782,7 +782,7 @@ function render() {
         'Cryo vault systems are on standby.',
         'Ambient light and frost fractures are frozen while this tab is inactive.'
       ],
-      '[ PRESS SPACE OR ENTER TO RESUME ]',
+      '[ PRESS SPACE, ENTER, OR ESCAPE TO RESUME ]',
       '#7ef9ff'
     );
   } else if (gameState === STATE.LEVEL_CLEAR) {
