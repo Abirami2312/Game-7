@@ -6,6 +6,9 @@ A single-screen 2D HTML5 Canvas / JavaScript iris-focus-driven simulation set in
 1. Extract the ZIP archive.
 2. Open `index.html` in any modern desktop web browser (Chrome, Firefox, Edge, Safari). No build tools or server required.
 
+## Browser Support
+The game uses the HTML5 Canvas, Web Audio, keyboard, and pointer APIs. It requires a modern browser with JavaScript enabled.
+
 ## Controls
 - **W / A / S / D or Arrow Keys**: Pilot the optical cryo-drone across vault lanes and avoid brittle frost fractures.
 - **E / Q** (near a frost-valve aperture) or **Left / Right Click on an Aperture**: Step shutter blades through `f/1.4`–`f/5.6` stops to match the dashed target ring. **Exact matches refund +1 step** to your move budget!
