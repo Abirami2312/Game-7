@@ -837,6 +837,13 @@ window.addEventListener('keyup', (e) => {
   keys[e.code] = false;
 });
 
+document.addEventListener('visibilitychange', () => {
+  if (document.hidden && gameState === STATE.PLAYING) {
+    stateBeforePause = gameState;
+    gameState = STATE.PAUSED;
+  }
+});
+
 canvas.addEventListener('mousedown', (e) => {
   sfx.init();
 
