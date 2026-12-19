@@ -21,4 +21,7 @@ The game uses the HTML5 Canvas, Web Audio, keyboard, and pointer APIs. It requir
 
 ## Objective
 Match every frost-valve aperture to its dashed target ring, capture the sharp silhouettes, and preserve drone hull integrity before the vault light expires.
+
+## Scoring
+Final score rewards remaining light, leftover iris moves, and drone hull integrity. The highest completed score is saved locally in the browser.
 "# Game-7" 
