@@ -1,3 +1,10 @@
+:root {
+  --cryo-bg: #050c14;
+  --cryo-panel: #081521;
+  --cryo-border: #2b6787;
+  --cryo-text: #e0f4ff;
+}
+
 * {
   box-sizing: border-box;
   margin: 0;
