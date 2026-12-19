@@ -798,6 +798,9 @@ function loop(now) {
 
 // --- INPUT HANDLERS ---
 window.addEventListener('keydown', (e) => {
+  if (['ArrowLeft', 'ArrowRight', 'ArrowUp', 'ArrowDown', 'Space'].includes(e.code)) {
+    e.preventDefault();
+  }
   keys[e.code] = true;
   sfx.init();
 
