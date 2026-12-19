@@ -91,6 +91,12 @@ let bestScore = 0;
 
 const keys = {};
 
+try {
+  bestScore = Number(localStorage.getItem('cryo-aperture-best') || 0);
+} catch (error) {
+  bestScore = 0;
+}
+
 // Iris stops (5 discrete f-stop aperture radii in px)
 const IRIS_LABELS = ['f/1.4', 'f/2.0', 'f/2.8', 'f/4.0', 'f/5.6'];
 
