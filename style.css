@@ -13,8 +13,8 @@
 }
 
 body {
-  background-color: #050c14;
-  color: #e0f4ff;
+  background-color: var(--cryo-bg);
+  color: var(--cryo-text);
   font-family: 'Courier New', Courier, monospace;
   display: flex;
   justify-content: center;
@@ -25,9 +25,9 @@ body {
 
 #game-wrapper {
   position: relative;
-  border: 2px solid #2b6787;
+  border: 2px solid var(--cryo-border);
   box-shadow: 0 0 42px rgba(0, 18, 34, 0.95), inset 0 0 24px rgba(102, 224, 255, 0.16);
-  background: #081521;
+  background: var(--cryo-panel);
 }
 
 canvas {
