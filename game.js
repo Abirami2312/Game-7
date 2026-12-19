@@ -159,6 +159,7 @@ const drone = {
   speed: 350,
   selectedAperture: 0,
   flashTimer: 0,
+  hitCooldown: 0,
   integrity: 100
 };
 
@@ -204,6 +205,7 @@ function initLevel(lvlNum) {
   drone.y = cfg.lanes[0].y;
   drone.selectedAperture = 0;
   drone.flashTimer = 0;
+  drone.hitCooldown = 0;
   drone.integrity = 100;
   captureFlashes.length = 0;
 }
@@ -291,6 +293,7 @@ function update(dt) {
   globalTime += dt;
   if (shakeTimer > 0) shakeTimer = Math.max(0, shakeTimer - dt);
   if (drone.flashTimer > 0) drone.flashTimer = Math.max(0, drone.flashTimer - dt);
+  if (drone.hitCooldown > 0) drone.hitCooldown = Math.max(0, drone.hitCooldown - dt);
 
   // Ambient frost motes
   for (const m of snowMotes) {
@@ -374,8 +377,9 @@ function update(dt) {
     const closestY = Math.max(fr.y, Math.min(drone.y, fr.y + fr.h));
     const dist = Math.hypot(drone.x - closestX, drone.y - closestY);
 
-    if (dist < drone.r) {
+    if (dist < drone.r && drone.hitCooldown <= 0) {
       shakeTimer = 0.35;
+      drone.hitCooldown = 1.25;
       sfx.playFrostHit();
       drone.integrity = Math.max(0, drone.integrity - 50);
       // Knock drone clear of the fracture beam
