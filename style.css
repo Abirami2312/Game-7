@@ -37,3 +37,8 @@ canvas {
   cursor: pointer;
   touch-action: none;
 }
+
+canvas:focus {
+  outline: 3px solid #5ef2c8;
+  outline-offset: -3px;
+}
