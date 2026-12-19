@@ -18,4 +18,7 @@ The game uses the HTML5 Canvas, Web Audio, keyboard, and pointer APIs. It requir
 ## Stages
 - **Vault 01 (Cryo Calibration Antechamber)**: Controlled tutorial room to master basic aperture f-stop alignment and silhouette capture before brittle frost fractures begin cycling.
 - **Vault 02 (Split-Lane Deep Freeze Array)**: Dual-target challenge across split North & South cryo lanes under tighter light decay, a strict 12-move budget, and active frost fracture patrols.
+
+## Objective
+Match every frost-valve aperture to its dashed target ring, capture the sharp silhouettes, and preserve drone hull integrity before the vault light expires.
 "# Game-7" 
